@@ -14,13 +14,13 @@
   },
   {
     "market": "NZ",
-    "text": "30 November 2026: GST return and payment are due for registered businesses with a taxable period ending 31 October.",
-    "url": "https://www.ird.govt.nz/gst/filing-and-paying-gst-and-refunds"
+    "text": "26 November 2026: MBIE's Survey of Business Operations found 52% of surveyed businesses were using AI and another 18% planned to. Eligible small businesses can check the government AI Advisory Pilot for practical implementation support.",
+    "url": "https://www.mbie.govt.nz/about/news/new-zealand-businesses-report-productivity-gains-from-ai"
   },
   {
     "market": "NZ",
-    "text": "30 November 2026: AIM instalments are due for monthly GST filers with a March balance date.",
-    "url": "https://www.ird.govt.nz/income-tax/provisional-tax/paying-your-provisional-tax/payment-dates-for-provisional-tax"
+    "text": "16 November 2026: Business.govt.nz's holiday-trading guidance reminds retailers and service businesses to check promotional claims, prices, delivery timeframes, returns, product safety and customer-data processes.",
+    "url": "https://www.business.govt.nz/news/black-friday-sales"
   },
   {
     "market": "NZ",
@@ -54,8 +54,8 @@
   },
   {
     "market": "UAE",
-    "text": "30 November 2026: the FTA lists the next VAT-return deadline for affected registrants. Confirm your assigned tax period in EmaraTax; any VAT payment is generally due with the return.",
-    "url": "https://www.tax.gov.ae/en/content/final.deadline.for.filling.vat.returns.aspx"
+    "text": "15 December 2026: the FTA lists the next Excise return deadline for affected registrants. Confirm your assigned period and obligations in EmaraTax.",
+    "url": "https://tax.gov.ae/en/announcements.aspx"
   }
 ];
   var pageMarket = document.body && document.body.getAttribute('data-market');
