@@ -39,8 +39,8 @@
   },
   {
     "market": "UAE",
-    "text": "30 October 2026: UAE MoF announced a revised e-invoicing penalty framework. For an Issuer or Recipient's implementation non-compliance, AED 5,000 applies initially, then AED 5,000 per month or part, capped at AED 50,000 in any 12 consecutive months.",
-    "url": "https://mof.gov.ae/en/news/mof-announces-updated-administrative-penalties-related-to-the-uae-einvoicing-system-to-enhance-clarity-and-support-business-compliance/"
+    "text": "31 December 2026: private-sector establishments with 50 or more workers must meet their 2026 Emiratisation target. MoHRE says the second-half requirement is an additional 1% growth in Emiratis employed in skilled jobs.",
+    "url": "https://mohre.gov.ae/en/media-center/news/30/10/2026/mohre-calls-on-private-sector-to-fast-track-emiratisation-efforts-achieve-targets-before-end-of"
   },
   {
     "market": "UAE",
