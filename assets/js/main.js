@@ -29,8 +29,8 @@
   },
   {
     "market": "NZ",
-    "text": "18 November 2026: NZ eInvoicing reported that 78 central government agencies can receive eInvoices, 36 can send them, and 67 software products are enabled. Businesses supplying government or larger customers can check whether their accounting software is ready.",
-    "url": "https://www.einvoicing.govt.nz/einvoicing/what-is-einvoicing/growth-metrics"
+    "text": "24 December 2026: Inland Revenue offices and phone lines close at 2pm and reopen on 5 January 2027. Payment dates do not change. Special employment-information filing rules apply to paydays from 25 December to 15 January.",
+    "url": "https://www.ird.govt.nz/updates/news-folder/2026/end-of-year-closedown-and-payment-dates-over-the-holiday-season"
   },
   {
     "market": "UAE",
