@@ -9,8 +9,8 @@
   var noticeMessages = [
   {
     "market": "NZ",
-    "text": "5 December 2026: deductions for wages and salaries paid from 16–30 November are due for large employers.",
-    "url": "https://www.ird.govt.nz/employing-staff/payday-filing/paying-deductions-to-inland-revenue"
+    "text": "15 January 2027: GST returns and payments are due for taxable periods ending 30 November. Check the filing period that applies to your business.",
+    "url": "https://www.ird.govt.nz/index/key-dates"
   },
   {
     "market": "NZ",
