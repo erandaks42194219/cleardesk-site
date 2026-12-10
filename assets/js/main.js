@@ -49,8 +49,8 @@
   },
   {
     "market": "UAE",
-    "text": "Small Business Relief: eligible Taxable Persons with annual revenue not exceeding AED 3m may elect for qualifying tax periods ending by 31 December 2029. Conditions and exclusions apply.",
-    "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-extension-of-small-business-relief-for-corporate-tax-purposes-until-31-december-2029/"
+    "text": "28 December 2026: the FTA lists a VAT return deadline for affected registrants. Check the tax period assigned to your business and confirm the filing and payment position in EmaraTax.",
+    "url": "https://tax.gov.ae/en/announcements.aspx"
   },
   {
     "market": "UAE",
