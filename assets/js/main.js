@@ -14,8 +14,8 @@
   },
   {
     "market": "NZ",
-    "text": "26 November 2026: MBIE's Survey of Business Operations found 52% of surveyed businesses were using AI and another 18% planned to. Eligible small businesses can check the government AI Advisory Pilot for practical implementation support.",
-    "url": "https://www.mbie.govt.nz/about/news/new-zealand-businesses-report-productivity-gains-from-ai"
+    "text": "30 November 2026: Business.govt.nz released a free 12-month Cash Flow Forecaster. SMEs can test monthly cash-in and cash-out, tax settings and what-if scenarios, then download the forecast.",
+    "url": "https://www.business.govt.nz/browse-our-resource-library/cash-flow-forecaster"
   },
   {
     "market": "NZ",
