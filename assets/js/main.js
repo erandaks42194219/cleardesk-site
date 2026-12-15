@@ -44,8 +44,8 @@
   },
   {
     "market": "UAE",
-    "text": "From 1 January 2027: transactions between members of the same Tax Group are temporarily excluded from e-invoicing for 24 months. UAE-local data storage is no longer required, but retention and FTA access duties remain.",
-    "url": "https://mof.gov.ae/en/news/ministry-of-finance-amends-electronic-invoicing-regulations-to-ease-the-burden-on-businesses/"
+    "text": "From 1 January 2027: VAT input-tax recovery for cash-paid supplies is subject to AED 100,000 per-supply and AED 1,000,000 aggregate thresholds over any 12 consecutive months. Cash is not banned; anti-splitting and payment-evidence rules apply.",
+    "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-decision-setting-out-financial-threshold-and-controls-governing-input-tax-recovery-for-cash-payments/"
   },
   {
     "market": "UAE",
