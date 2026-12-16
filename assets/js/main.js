@@ -54,8 +54,8 @@
   },
   {
     "market": "UAE",
-    "text": "15 December 2026: the FTA lists the next Excise return deadline for affected registrants. Confirm your assigned period and obligations in EmaraTax.",
-    "url": "https://tax.gov.ae/en/announcements.aspx"
+    "text": "Published 11 December 2026; effective 15 November 2026: UAE Tax Procedures Law amendments revise audit evidence, estimated assessments, refund reviews and appeal settlements. Keep complete supporting records and check the official procedures.",
+    "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-amendments-to-tax-procedures-law-to-enhance-efficiency-and-tax-certainty/"
   }
 ];
   var pageMarket = document.body && document.body.getAttribute('data-market');
