@@ -54,8 +54,8 @@
   },
   {
     "market": "UAE",
-    "text": "Published 11 December 2026; effective 15 November 2026: UAE Tax Procedures Law amendments revise audit evidence, estimated assessments, refund reviews and appeal settlements. Keep complete supporting records and check the official procedures.",
-    "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-amendments-to-tax-procedures-law-to-enhance-efficiency-and-tax-certainty/"
+    "text": "17 December 2026: UAE labour-law amendments define a fictitious establishment as licensed but carrying out no actual business activity. Using one to bypass labour rules is subject to fines of AED 200,000 to AED 1 million for both the person and the establishment.",
+    "url": "https://www.mohre.gov.ae/en/media-center/news/17/12/2026/uae-government-issues-federal-decree-law-amending-certain-provisions-of-federal-decree-law"
   }
 ];
   var pageMarket = document.body && document.body.getAttribute('data-market');
