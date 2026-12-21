@@ -19,8 +19,8 @@
   },
   {
     "market": "NZ",
-    "text": "16 November 2026: Business.govt.nz's holiday-trading guidance reminds retailers and service businesses to check promotional claims, prices, delivery timeframes, returns, product safety and customer-data processes.",
-    "url": "https://www.business.govt.nz/news/black-friday-sales"
+    "text": "21 December 2026: Stats NZ's New Zealand Activity Index was 1.7% higher than in November 2025. The index combines indicators including spending, employment conditions, traffic, electricity, business outlook and manufacturing activity; it is not a GDP measure.",
+    "url": "https://www.stats.govt.nz/indicators/new-zealand-activity-index/"
   },
   {
     "market": "NZ",
