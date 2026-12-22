@@ -24,8 +24,8 @@
   },
   {
     "market": "NZ",
-    "text": "21 December 2026: employer deductions are due for November for small-to-medium employers, and for wages and salaries paid from 1–15 December for large employers.",
-    "url": "https://www.ird.govt.nz/employing-staff/payday-filing/paying-deductions-to-inland-revenue"
+    "text": "22 December 2026: Stats NZ's September-quarter economic snapshot reports fuel prices fell from the June quarter but remained higher than a year earlier. Annual inflation was 3.7%, unemployment was 5.7%, and retail activity rose 2.2% from the previous quarter.",
+    "url": "https://www.stats.govt.nz/publications/"
   },
   {
     "market": "NZ",
