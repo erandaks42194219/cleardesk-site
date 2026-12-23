@@ -54,8 +54,8 @@
   },
   {
     "market": "UAE",
-    "text": "17 December 2026: UAE labour-law amendments define a fictitious establishment as licensed but carrying out no actual business activity. Using one to bypass labour rules is subject to fines of AED 200,000 to AED 1 million for both the person and the establishment.",
-    "url": "https://www.mohre.gov.ae/en/media-center/news/17/12/2026/uae-government-issues-federal-decree-law-amending-certain-provisions-of-federal-decree-law"
+    "text": "21 December 2026: the Ministry of Finance expanded e-invoicing exclusions. They include board-member duties and imports through a VAT-registered goods import agent where customs value is no more than AED 1,000 and customs clearance occurs by 30 June 2027. Other conditions and exclusions apply.",
+    "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-a-decision-to-introduce-amendments-to-the-electronic-invoicing-system-provisions-to-address-specific-business-scenarios/"
   }
 ];
   var pageMarket = document.body && document.body.getAttribute('data-market');
