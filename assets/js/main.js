@@ -19,8 +19,8 @@
   },
   {
     "market": "NZ",
-    "text": "21 December 2026: Stats NZ's New Zealand Activity Index was 1.7% higher than in November 2025. The index combines indicators including spending, employment conditions, traffic, electricity, business outlook and manufacturing activity; it is not a GDP measure.",
-    "url": "https://www.stats.govt.nz/indicators/new-zealand-activity-index/"
+    "text": "Christmas 2026 and New Year 2027 payroll: pay at least time-and-a-half for public-holiday hours worked. An alternative holiday usually applies if it is a normal working day. Check which day each employee observes.",
+    "url": "https://www.employment.govt.nz/news-and-updates/what-employers-and-employees-need-to-know-this-holiday-season"
   },
   {
     "market": "NZ",
@@ -29,7 +29,7 @@
   },
   {
     "market": "NZ",
-    "text": "24 December 2026: Inland Revenue offices and phone lines close at 2pm and reopen on 5 January 2027. Payment dates do not change. Special employment-information filing rules apply to paydays from 25 December to 15 January.",
+    "text": "For paydays from 25 December 2026 to 15 January 2027, file employment information within 2 working days after 15 January if filing online, or 10 if filing on paper. Payment dates are unchanged.",
     "url": "https://www.ird.govt.nz/updates/news-folder/2026/end-of-year-closedown-and-payment-dates-over-the-holiday-season"
   },
   {
