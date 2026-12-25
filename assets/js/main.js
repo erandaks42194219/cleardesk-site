@@ -34,8 +34,8 @@
   },
   {
     "market": "UAE",
-    "text": "In-scope businesses below AED 50m revenue: appoint an e-invoicing ASP by 31 March 2027; implement from 1 July 2027. Exclusions apply.",
-    "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-the-issuance-of-two-ministerial-decisions-on-the-scope-of-obligations-and-the-timelines-for-implementing-the-electronic-invoicing-system-2/"
+    "text": "Corporate Tax Small Business Relief did not end in 2026. The Ministry of Finance extended it to tax periods ending by 31 December 2029. Eligible businesses with revenue of AED 3 million or less may elect for relief, subject to conditions.",
+    "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-extension-of-small-business-relief-for-corporate-tax-purposes-until-31-december-2029/"
   },
   {
     "market": "UAE",
